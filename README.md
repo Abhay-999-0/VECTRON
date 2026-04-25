@@ -22,7 +22,7 @@ It is built for the moment before a refactor, migration, or onboarding session, 
 
 ## Live Demo
 
-**[vectron-production.up.railway.app](https://vectron-production.up.railway.app)**
+**[vectron-production.up.railway.app](https://vectron-production-3480.up.railway.app/)**
 
 Upload a repository ZIP or analyze a public GitHub URL. No signup required.
 
